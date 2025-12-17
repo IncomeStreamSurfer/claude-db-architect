@@ -1,0 +1,10 @@
+{
+  "name": "db-architect",
+  "version": "1.0.0",
+  "description": "Database schema design and optimization expert for SQL and NoSQL databases",
+  "author": "IncomeStreamSurfer",
+  "license": "MIT",
+  "skills": [
+    "db-architect"
+  ]
+}
